@@ -8,9 +8,15 @@ I'm an electronics and embedded systems engineer in Sri Lanka. I design 4-layer 
 - **Before:** Research Assistant at SLIIT. I designed a low-cost hybrid MEMS–geophone earthquake sensor with CRISiSLab (Massey University, NZ). It recorded a real Mw 5.4 earthquake with peak acceleration within ~5 % of a commercial reference.
 - **Education:** MSc in Computer Science (in progress), University of Sri Jayewardenepura; BSc in Physical Science (Physics & Electronics), University of Kelaniya.
 
-### Featured project
+### Featured projects
 
-**[Peltier temperature regulator](https://github.com/DulanSashik/peltier-temperature-regulator):** a PID-controlled thermoelectric stage that heats and cools a sample, settles within ±1 °C in 24 s, and finds phase transitions from latent-heat dips. The repository includes the firmware, the raw data and the analysis.
+| Project | What it is |
+|---|---|
+| [**REACT battery-swapping station**](https://github.com/DulanSashik/react-battery-swapping-station) | Station master and battery-slot controller boards, CAN charger-control firmware, and EV tuk-tuk CAN integration for an Innovate UK project |
+| [**Pole-mounted battery storage controller**](https://github.com/DulanSashik/pole-mounted-battery-controller) | 4-layer EMS and communications controller linking the BMS, PCS and energy meter over isolated field buses, with Ethernet and LTE uplinks |
+| [**Solar inverter network gateway**](https://github.com/DulanSashik/solar-network-gateway) | Secure 4G gateway that monitors and curtails rooftop-solar inverters over isolated RS-485 Modbus |
+| [**Earthquake early-warning sensor**](https://github.com/DulanSashik/eew-hybrid-seismic-sensor) | Low-cost hybrid MEMS–geophone sensor that recorded a real Mw 5.4 earthquake in close agreement with a commercial reference |
+| [**Peltier temperature regulator**](https://github.com/DulanSashik/peltier-temperature-regulator) | PID-controlled thermoelectric stage that detects phase transitions; firmware, raw data and analysis included |
 
 ### Tools I use
 
