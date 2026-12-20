@@ -1,6 +1,6 @@
 ## Hi, I'm Dulan Sashik
 
-I'm an electronics and embedded systems engineer in Sri Lanka. I design 4-layer mixed-signal and power boards in Altium, write C/C++ firmware for STM32 and ESP32, and build Python tools for testing and data analysis. My work has mostly been for EV, battery-storage, grid-edge and seismic-sensing products.
+I'm an electronics and embedded systems engineer in Sri Lanka. I design multi-layer mixed-signal and power boards in Altium, write C/C++ firmware for STM32 and ESP32, and build Python tools for testing and data analysis. My work has mostly been for EV, battery-storage, grid-edge and seismic-sensing products.
 
 - **Now:** R&D Engineer (Electronics) at Alta Vision.
   - REACT: controller boards and CAN charger firmware for a battery-swapping station, an Innovate UK-funded project converting tuk-tuks to electric.
